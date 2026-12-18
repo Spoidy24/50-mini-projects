@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🔐 Password Generator</title><link rel="stylesheet" href="style.css"></head><body><main class="wrap">
+<h1>🔐 Password Generator</h1><p class="sub">Generate strong passwords locally — nothing leaves your device.</p><section class="card"><div class="row"><input id="out" readonly><button id="copy">Copy</button></div>
+<label>Length: <span id="lenVal">16</span></label><input type="range" id="len" min="8" max="32" value="16">
+<label><input type="checkbox" id="upper" checked style="width:auto"> Uppercase</label>
+<label><input type="checkbox" id="lower" checked style="width:auto"> Lowercase</label>
+<label><input type="checkbox" id="nums" checked style="width:auto"> Numbers</label>
+<label><input type="checkbox" id="syms" checked style="width:auto"> Symbols</label>
+<div style="height:10px;background:#334155;border-radius:99px;margin:16px 0"><div id="meter" style="height:100%;border-radius:99px;background:#22c55e;width:80%"></div></div>
+<p id="strength"></p><button id="gen" style="width:100%">Generate</button></section></main>
+<script src="script.js"></script></body></html>

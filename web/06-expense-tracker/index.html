@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>💸 Expense Tracker</title><link rel="stylesheet" href="style.css"></head><body><main class="wrap">
+<h1>💸 Expense Tracker</h1><p class="sub">Track income and expenses with a running balance, stored locally.</p><section class="card"><div class="grid"><div class="stat">Balance<b id="bal">₹0</b></div><div class="stat">Income<b id="inc">₹0</b></div><div class="stat">Expenses<b id="exp">₹0</b></div></div>
+<div class="row" style="margin-top:16px"><input id="desc" placeholder="Description"><input id="amt" type="number" placeholder="Amount ₹">
+<select id="type"><option value="-1">Expense</option><option value="1">Income</option></select>
+<select id="cat"><option>Food</option><option>Travel</option><option>Study</option><option>Fun</option><option>Other</option></select>
+<button id="add">Add</button></div><ul id="list"></ul><p id="breakdown"></p></section></main>
+<script src="script.js"></script></body></html>

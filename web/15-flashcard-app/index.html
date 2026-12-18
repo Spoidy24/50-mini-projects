@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🗂️ Flashcard App</title><link rel="stylesheet" href="style.css"></head><body><main class="wrap">
+<h1>🗂️ Flashcard App</h1><p class="sub">Study CSE flashcards with a 3D flip, shuffle and know/don't-know tracking.</p><section class="card"><div id="card" style="perspective:800px;cursor:pointer"><div id="inner" style="position:relative;height:220px;transition:transform .5s;transform-style:preserve-3d">
+<div id="front" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:1.4rem;background:#312e81;border-radius:16px;padding:20px;text-align:center;backface-visibility:hidden"></div>
+<div id="back" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:1.15rem;background:#14532d;border-radius:16px;padding:20px;text-align:center;backface-visibility:hidden;transform:rotateY(180deg)"></div>
+</div></div><p style="text-align:center;color:#94a3b8">Click card to flip · <span id="pos"></span> · Known: <span id="known">0</span></p>
+<div class="row"><button class="ghost" id="prev">← Prev</button><button id="know">✅ I know this</button>
+<button class="ghost" id="next">Next →</button><button class="ghost" id="shuffle">Shuffle</button></div>
+<div class="row" style="margin-top:16px"><input id="q" placeholder="New question"><input id="a" placeholder="Answer"><button id="add">Add card</button></div></section></main>
+<script src="script.js"></script></body></html>

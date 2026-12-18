@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>⚖️ BMI Calculator</title><link rel="stylesheet" href="style.css"></head><body><main class="wrap">
+<h1>⚖️ BMI Calculator</h1><p class="sub">Body Mass Index with category gauge and healthy weight range.</p><section class="card"><label>Height: <span id="hVal">170</span> cm</label><input type="range" id="h" min="120" max="220" value="170">
+<label>Weight: <span id="wVal">65</span> kg</label><input type="range" id="w" min="30" max="160" value="65">
+<div class="big" id="bmi"></div><p id="cat" style="text-align:center;font-size:1.2rem"></p>
+<div style="height:14px;border-radius:99px;background:linear-gradient(90deg,#38bdf8,#22c55e 40%,#f59e0b 65%,#ef4444);position:relative">
+<div id="marker" style="position:absolute;top:-4px;width:6px;height:22px;background:#fff;border-radius:3px"></div></div>
+<p id="range" style="text-align:center"></p></section></main>
+<script src="script.js"></script></body></html>
